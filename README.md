@@ -6,13 +6,17 @@ Flutter and Supabase.
 This repository currently contains the **data foundation** for spec v1.3: the Supabase schema with row-level
 security, versioned game policies (rank thresholds, XP awards, leagues, mastery, trophies), the 195-country
 allowlist, reference data for the seven subject categories and the Hall of Legends, and a validated import of the
-520-question **draft** test bank. The Flutter app is the next phase. See
-[`docs/INTEGRATION_AUDIT.md`](docs/INTEGRATION_AUDIT.md) for what was found, what is missing and the plan.
+520-question **draft** test bank. Spec v1.4 adds Learning tiers, the Daily World Challenge and Explorer
+Campaigns (server functions and schema) and the first Flutter app shell in `app/`. See
+[`docs/INTEGRATION_AUDIT.md`](docs/INTEGRATION_AUDIT.md) for the v1.3 audit and
+[`docs/V14_INTEGRATION.md`](docs/V14_INTEGRATION.md) for v1.4: what changed, tests, rollback and blockers.
 
 ## Layout
 
 | Path | What it is |
 |---|---|
+| `app/` | Flutter app (Android and iOS): five tabs, campaign collection and previews, learning map, daily status. Runs on bundled preview data until a Supabase project exists. |
+| `content/campaigns/` | Explorer Campaign plan (stories, route nodes, levels, unlock and reward policy). Regenerate the seed, app preview data and gap report with `tool/generate_campaign_seed.py`. |
 | `design/` | Your style guide, design tokens and Flutter theme, copied verbatim. The source of truth for all visuals. |
 | `docs/` | Spec v1.3 (current) and v1.2, the integration audit and asset provenance. |
 | `assets/data/` | Canonical 195-country allowlist (v1.3). Regenerate its seed with `tool/generate_country_seed.py`. |
@@ -34,6 +38,13 @@ supabase db push            # applies supabase/migrations in order
 ```
 
 Or apply each file in `supabase/migrations/` in name order with `psql`. Every migration is idempotent.
+After importing questions, link draft candidates to campaign levels and learning nodes (service role; safe to re-run):
+
+```sql
+select public.apply_v14_question_links();
+```
+
+To undo v1.4, take a backup and run `supabase/rollback/20261130_v14_rollback.sql` by hand.
 
 ### Environment variables
 
@@ -79,14 +90,19 @@ Only `approved` questions can be marked `ranked_eligible`.
 ## Tests
 
 ```bash
-python3 -m unittest discover -s tests -p 'test_*.py'   # validator, art and flags: 17 tests
+python3 -m unittest discover -s tests -p 'test_*.py'   # validator, art, flags, campaign plan: 23 tests
 tests/run_db_tests.sh                                  # needs Postgres 15+ binaries (initdb, pg_ctl, psql)
+cd app && flutter analyze && flutter test              # Flutter 3.50: 20 widget and unit tests
 ```
+
+Run the app with `cd app && flutter run` (Android emulator or iOS simulator).
 
 `run_db_tests.sh` starts a temporary Postgres with a small Supabase stand-in (`tests/sql/00_supabase_stub.sql`),
 applies all migrations twice, imports the bank twice, and checks seeds, the 195-country catalog, import counts, RLS,
 the editorial path, rank boundaries (0/499/500/1499/1500/49999/50000), duplicate-award prevention, category trophy
-tiers, league promotion/relegation for large and small groups, and offline-sync idempotency. CI runs both on every push and pull request.
+tiers, league promotion/relegation for large and small groups, offline-sync idempotency, and for v1.4: learning
+prerequisites and replay, daily UTC rollover, grace, streaks and leaderboards, campaign locks, unlocks, sequencing,
+one-time rewards and RLS. CI runs all three suites plus Android and iOS debug builds on every push and pull request.
 
 ## Asset licensing
 
@@ -104,7 +120,8 @@ switch `is_active`; earned XP and trophies are never rewritten.
 
 | Phase | State |
 |---|---|
-| A. Audit | Done (`docs/INTEGRATION_AUDIT.md`) |
-| B. Foundation | Database done (v1.3); Flutter app, theme wiring and mobile CI not started |
-| C. Test content | Import, QA report and sandbox RPCs done; Storage upload and sandbox UI not started |
+| A. Audit | Done (`docs/INTEGRATION_AUDIT.md`, v1.4 in `docs/V14_INTEGRATION.md`) |
+| B. Foundation | Database done (v1.3 + v1.4); Flutter shell with five tabs done; Supabase wiring waits for a project |
+| C. Test content | Import, QA report and sandbox RPCs done; Storage upload not started |
+| v1.4 modes | Learning, Daily and Campaign server logic done and tested; no approved content yet, so players see them as unavailable; question player not built |
 | D–F | Not started |

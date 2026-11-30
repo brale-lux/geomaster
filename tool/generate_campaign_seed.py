@@ -40,6 +40,12 @@ CAMPAIGN_BADGES = {
     "james_cook": ("Pacific Voyages Historian", "Completed James Cook's Pacific voyages and their encounters."),
 }
 DEFAULT_QUESTIONS_PER_LEVEL = 5
+# historical_people.display_name for each campaign person (existing Hall rows + plan's new people).
+PERSON_NAMES = {
+    "marco_polo": "Marco Polo", "ibn_battuta": "Ibn Battuta", "zheng_he": "Zheng He",
+    "ferdinand_magellan": "Ferdinand Magellan", "christopher_columbus": "Christopher Columbus",
+    "vasco_da_gama": "Vasco da Gama", "james_cook": "James Cook",
+}
 
 
 def q(value) -> str:
@@ -99,6 +105,9 @@ def validate(plan: dict, bank_ids: set[str]) -> None:
             for s in group:
                 if s not in slugs:
                     errors.append(f"unlock rule references unknown campaign {s}")
+    for p in plan["new_historical_people"]:
+        if PERSON_NAMES.get(p["slug"]) != p["display_name"]:
+            errors.append(f'PERSON_NAMES mismatch for {p["slug"]}')
     if errors:
         sys.exit("plan validation failed:\n  " + "\n  ".join(errors))
 
@@ -308,7 +317,8 @@ def build_app(plan: dict) -> dict:
         "unlock_policy": plan["unlock_policy"],
         "reward_policy": {k: v for k, v in plan["reward_policy"].items() if k != "note"},
         "campaigns": [{
-            "slug": c["slug"], "title": c["title"], "date_label": c["date_label"], "is_starter": c["is_starter"],
+            "slug": c["slug"], "title": c["title"], "person_name": PERSON_NAMES[c["person_slug"]],
+            "date_label": c["date_label"], "is_starter": c["is_starter"],
             "overview": c["overview"], "route_summary": c["route_summary"], "perspective_note": c.get("perspective_note"),
             "planned_level_count": c["planned_level_count"], "content_status": c["content_status"],
             "badge_name": CAMPAIGN_BADGES[c["slug"]][0],

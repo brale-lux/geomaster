@@ -70,6 +70,7 @@
   {
    "slug": "marco_polo",
    "title": "Marco Polo: The Road to Khanbaliq",
+   "person_name": "Marco Polo",
    "date_label": "1271 – 1295",
    "is_starter": true,
    "overview": "Follow a Venetian merchant family across Asia to the court of Kublai Khan and back by sea. Much of what we know comes from Marco Polo's own book, so each level marks what other records confirm and what historians still debate.",
@@ -474,6 +475,7 @@
   {
    "slug": "christopher_columbus",
    "title": "Columbus: Atlantic Crossings and Their Consequences",
+   "person_name": "Christopher Columbus",
    "date_label": "1492 – 1504",
    "is_starter": true,
    "overview": "Four Atlantic voyages sponsored by the Crown of Castile, the Caribbean societies they reached, and the colonisation and harm that followed. The islands were home to Taíno, Lucayan and Kalinago peoples long before 1492.",
@@ -808,6 +810,7 @@
   {
    "slug": "ibn_battuta",
    "title": "Ibn Battuta: Thirty Years Across Afro-Eurasia",
+   "person_name": "Ibn Battuta",
    "date_label": "1325 – 1354",
    "is_starter": true,
    "overview": "A young legal scholar leaves Tangier on pilgrimage and keeps travelling for nearly thirty years, through North Africa, the Middle East, East Africa, Central and South Asia, and West Africa.",
@@ -1206,6 +1209,7 @@
   {
    "slug": "zheng_he",
    "title": "Zheng He: The Treasure Fleets",
+   "person_name": "Zheng He",
    "date_label": "1405 – 1433",
    "is_starter": false,
    "overview": "Seven Ming dynasty voyages across the Indian Ocean, combining diplomacy, trade and naval power.",
@@ -1255,6 +1259,7 @@
   {
    "slug": "ferdinand_magellan",
    "title": "Magellan and Elcano: Around the World",
+   "person_name": "Ferdinand Magellan",
    "date_label": "1519 – 1522",
    "is_starter": false,
    "overview": "The Spanish expedition that crossed the Pacific and returned as the first circumnavigation. Magellan was killed at Mactan in 1521; Juan Sebastián Elcano completed the voyage.",
@@ -1304,6 +1309,7 @@
   {
    "slug": "vasco_da_gama",
    "title": "Vasco da Gama: The Sea Route to India",
+   "person_name": "Vasco da Gama",
    "date_label": "1497 – 1524",
    "is_starter": false,
    "overview": "Portugal's first voyage around Africa to India and the violent establishment of Portuguese power in the Indian Ocean.",
@@ -1346,6 +1352,7 @@
   {
    "slug": "james_cook",
    "title": "James Cook: Pacific Voyages",
+   "person_name": "James Cook",
    "date_label": "1768 – 1779",
    "is_starter": false,
    "overview": "Three British naval voyages across the Pacific, with science, mapping and encounters that had lasting colonial consequences.",

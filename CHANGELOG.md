@@ -2,6 +2,17 @@
 
 ## Unreleased
 
+### v1.4: Learning, Daily World Challenge, Explorer Campaigns (2026-11-30)
+
+- Twelve additive, idempotent migrations: learning curriculum (5 tiers, 40 nodes, prerequisites), daily challenge
+  scheduling, attempts and streaks, explorer campaigns (7 explorers, chapters, route nodes, 69 level slots,
+  unlock rules, chapter and campaign badges, 100 XP + 50 GeoPoints once per campaign), server functions, RLS.
+- v1.3 XP rules kept: +30/+20 daily, practice caps. Campaign completion XP sits outside the caps, pending owner sign-off.
+- Campaign plan in `content/campaigns/`, generator, and content gap report (795 new questions needed, 0 approved).
+- Flutter app in `app/`: five tabs, campaign collection with locked previews, Marco Polo detail and route map,
+  learning map, daily status. CI jobs for analyze, test, Android and iOS debug builds.
+- Manual rollback script and `docs/V14_INTEGRATION.md`.
+
 ### Country flags (2026-11-17)
 - All 195 flags fetched from Wikimedia Commons (`tool/fetch_flags.py`) at their true proportions, sanitised,
   with per-file licence, author and restriction tags (`assets/flags/MANIFEST.json`, `country_flag_assets`).
