@@ -1,0 +1,1396 @@
+{
+ "plan_version": "explorer-campaigns-2026-11-v1",
+ "notice": "Offline preview data generated from the draft content plan. Not production content.",
+ "unlock_policy": {
+  "version": 1,
+  "starters": [
+   "marco_polo",
+   "christopher_columbus",
+   "ibn_battuta"
+  ],
+  "rules": [
+   {
+    "target": "zheng_he",
+    "any_of": [
+     [
+      "marco_polo"
+     ],
+     [
+      "christopher_columbus"
+     ],
+     [
+      "ibn_battuta"
+     ]
+    ]
+   },
+   {
+    "target": "ferdinand_magellan",
+    "any_of": [
+     [
+      "marco_polo"
+     ],
+     [
+      "christopher_columbus"
+     ],
+     [
+      "ibn_battuta"
+     ]
+    ]
+   },
+   {
+    "target": "vasco_da_gama",
+    "any_of": [
+     [
+      "zheng_he"
+     ],
+     [
+      "ferdinand_magellan"
+     ]
+    ]
+   },
+   {
+    "target": "james_cook",
+    "any_of": [
+     [
+      "ferdinand_magellan"
+     ]
+    ]
+   }
+  ]
+ },
+ "reward_policy": {
+  "version": 1,
+  "chapter_badge": true,
+  "campaign_badge": true,
+  "campaign_xp": 100,
+  "campaign_geopoints": 50,
+  "counts_toward_daily_caps": false
+ },
+ "campaigns": [
+  {
+   "slug": "marco_polo",
+   "title": "Marco Polo: The Road to Khanbaliq",
+   "date_label": "1271 – 1295",
+   "is_starter": true,
+   "overview": "Follow a Venetian merchant family across Asia to the court of Kublai Khan and back by sea. Much of what we know comes from Marco Polo's own book, so each level marks what other records confirm and what historians still debate.",
+   "route_summary": "Venice, Acre and Ayas; across Persia and the Pamirs; the Tarim Basin to Shangdu and Dadu; travels in Yuan China; by sea via Sumatra, Sri Lanka and India to Hormuz, then overland home to Venice.",
+   "perspective_note": "The Travels was dictated to Rustichello da Pisa and survives in many differing manuscripts. Some episodes are not confirmed by Chinese or Persian records; present them as Marco Polo's claims.",
+   "planned_level_count": 25,
+   "content_status": "level_slots_draft",
+   "badge_name": "Khanbaliq Envoy",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Venice and Origins",
+     "route_segment": "Venice – Constantinople – Acre – Ayas",
+     "planned_levels": 5,
+     "levels": [
+      {
+       "number": 1,
+       "title": "The Merchant Republic",
+       "timeframe": "c. 1254 – 1260",
+       "node": {
+        "label": "Venice",
+        "lat": 45.4371,
+        "lon": 12.3326,
+        "region": "Republic of Venice",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Marco Polo is born into a Venetian merchant family around 1254. Venice grows rich from sea trade linking the Mediterranean with Constantinople and the Levant."
+      },
+      {
+       "number": 2,
+       "title": "Gateway at Constantinople",
+       "timeframe": "c. 1253 – 1260",
+       "node": {
+        "label": "Constantinople",
+        "lat": 41.0086,
+        "lon": 28.9802,
+        "region": "Byzantine Empire",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "Niccolò and Maffeo Polo trade in Constantinople, where Venetian merchants held privileges after 1204, before heading to the Black Sea."
+      },
+      {
+       "number": 3,
+       "title": "The Brothers' First Journey",
+       "timeframe": "c. 1260 – 1269",
+       "node": {
+        "label": "Sudak (Soldaia), Crimea",
+        "lat": 44.8497,
+        "lon": 34.9744,
+        "region": "Black Sea coast, Golden Horde lands",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "account_only",
+       "story": "According to the book, the brothers travelled from the Black Sea through Mongol lands and reached Kublai Khan, returning with a request for learned men from the Pope."
+      },
+      {
+       "number": 4,
+       "title": "Letters from Acre",
+       "timeframe": "1271",
+       "node": {
+        "label": "Acre",
+        "lat": 32.9236,
+        "lon": 35.0697,
+        "region": "Crusader Kingdom of Jerusalem",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "In 1271 the Polos, now with Marco, receive letters at Acre from the newly elected Pope Gregory X, who had been in the Holy Land when chosen."
+      },
+      {
+       "number": 5,
+       "title": "Departure from Ayas",
+       "timeframe": "1271",
+       "node": {
+        "label": "Ayas (Laiazzo)",
+        "lat": 36.7686,
+        "lon": 35.7867,
+        "region": "Armenian Kingdom of Cilicia",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "The overland journey begins at Ayas, a busy port of Lesser Armenia where Venetian and Genoese merchants traded spices and silk."
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "title": "The Journey East",
+     "route_segment": "Tabriz – Hormuz – Badakhshan – Pamirs – Tarim Basin",
+     "planned_levels": 5,
+     "levels": [
+      {
+       "number": 6,
+       "title": "Tabriz in the Ilkhanate",
+       "timeframe": "c. 1271 – 1272",
+       "node": {
+        "label": "Tabriz",
+        "lat": 38.08,
+        "lon": 46.2919,
+        "region": "Ilkhanate (Persia)",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "disputed",
+       "story": "The book describes Tabriz as a great trading city of the Ilkhanate. Whether the Polos passed through it on the outward journey is uncertain."
+      },
+      {
+       "number": 7,
+       "title": "The Port of Hormuz",
+       "timeframe": "c. 1272",
+       "node": {
+        "label": "Hormuz",
+        "lat": 27.094,
+        "lon": 56.452,
+        "region": "Strait of Hormuz",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "account_only",
+       "story": "At Hormuz the travellers consider sailing to India but judge the stitched ships unsafe, and turn inland instead."
+      },
+      {
+       "number": 8,
+       "title": "Gems of Badakhshan",
+       "timeframe": "c. 1272 – 1273",
+       "node": {
+        "label": "Badakhshan",
+        "lat": 37.1,
+        "lon": 70.8,
+        "region": "Hindu Kush (present-day Afghanistan/Tajikistan)",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "account_only",
+       "story": "Marco writes of spending about a year recovering from illness in the highlands of Badakhshan, known for its lapis lazuli and spinel 'balas rubies'."
+      },
+      {
+       "number": 9,
+       "title": "Over the Pamirs to Kashgar",
+       "timeframe": "c. 1273",
+       "node": {
+        "label": "Kashgar",
+        "lat": 39.4704,
+        "lon": 75.9898,
+        "region": "Western Tarim Basin",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "The route climbs the high Pamir plateau, where the book notes fire burns poorly, then descends to the oasis city of Kashgar."
+      },
+      {
+       "number": 10,
+       "title": "Across the Desert of Lop",
+       "timeframe": "c. 1274 – 1275",
+       "node": {
+        "label": "Lop Nur region",
+        "lat": 40.3,
+        "lon": 90.2,
+        "region": "Taklamakan / Lop Desert",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "account_only",
+       "story": "Caravans stock up for a month-long desert crossing. Travellers' tales of voices luring people off the path appear in the book."
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "title": "The Mongol Empire and Kublai Khan",
+     "route_segment": "Shangdu – Dadu (Khanbaliq) – Xiangyang",
+     "planned_levels": 5,
+     "levels": [
+      {
+       "number": 11,
+       "title": "Summer Palace at Shangdu",
+       "timeframe": "c. 1275",
+       "node": {
+        "label": "Shangdu (Xanadu)",
+        "lat": 42.3594,
+        "lon": 116.1844,
+        "region": "Inner Mongolia, Yuan dynasty",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "The Polos reach Kublai Khan at his summer capital, Shangdu, around 1275. Its ruins are now a UNESCO World Heritage Site."
+      },
+      {
+       "number": 12,
+       "title": "The Great Capital, Dadu",
+       "timeframe": "c. 1275 – 1290",
+       "node": {
+        "label": "Dadu (Khanbaliq, present-day Beijing)",
+        "lat": 39.9042,
+        "lon": 116.4074,
+        "region": "Yuan dynasty",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Kublai Khan's new capital Dadu, called Khanbaliq by Turkic and Persian speakers, is laid out on a grand plan."
+      },
+      {
+       "number": 13,
+       "title": "Money Made of Paper",
+       "timeframe": "1260s – 1290s",
+       "node": {
+        "label": "Dadu mint",
+        "lat": 39.9042,
+        "lon": 116.4074,
+        "region": "Yuan dynasty",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "The book amazes European readers with Yuan paper money (chao), backed by imperial authority. Chinese states had used paper money since the Song dynasty."
+      },
+      {
+       "number": 14,
+       "title": "Relay Stations of the Empire",
+       "timeframe": "1270s – 1290s",
+       "node": {
+        "label": "Yuan postal road",
+        "lat": 40.5,
+        "lon": 115.5,
+        "region": "Northern China",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "Messengers change horses at a network of relay stations, the jam or yam, which let orders travel quickly across the empire."
+      },
+      {
+       "number": 15,
+       "title": "The Siege of Xiangyang Claim",
+       "timeframe": "1268 – 1273",
+       "node": {
+        "label": "Xiangyang",
+        "lat": 32.009,
+        "lon": 112.122,
+        "region": "Song–Yuan frontier",
+        "certainty": "documented"
+       },
+       "narrative_basis": "disputed",
+       "story": "The book says the Polos helped build siege engines at Xiangyang, but the siege ended in 1273, before they arrived. Chinese and Persian sources credit engineers from the Ilkhanate."
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "title": "Asia and Commerce",
+     "route_segment": "Grand Canal – Yangzhou – Hangzhou – Yunnan – Quanzhou",
+     "planned_levels": 5,
+     "levels": [
+      {
+       "number": 16,
+       "title": "Along the Grand Canal",
+       "timeframe": "1280s",
+       "node": {
+        "label": "Grand Canal",
+        "lat": 34.5,
+        "lon": 117.5,
+        "region": "Eastern China",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "Grain barges travel the Grand Canal linking the rich south with the northern capital. The Yuan rebuilt sections to reach Dadu."
+      },
+      {
+       "number": 17,
+       "title": "Governor of Yangzhou?",
+       "timeframe": "1280s",
+       "node": {
+        "label": "Yangzhou",
+        "lat": 32.3942,
+        "lon": 119.4129,
+        "region": "Yuan dynasty",
+        "certainty": "documented"
+       },
+       "narrative_basis": "disputed",
+       "story": "Some manuscripts say Marco governed Yangzhou for three years. No Chinese record confirms this; some scholars suggest he held a lesser post, perhaps connected to the salt administration."
+      },
+      {
+       "number": 18,
+       "title": "Kinsay, City of Heaven",
+       "timeframe": "1280s",
+       "node": {
+        "label": "Hangzhou (Kinsay)",
+        "lat": 30.2741,
+        "lon": 120.1551,
+        "region": "Former Southern Song capital",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "The former Southern Song capital Hangzhou, called Kinsay in the book, impresses with its lake, canals, bridges and markets."
+      },
+      {
+       "number": 19,
+       "title": "Salt and Shell Money in Yunnan",
+       "timeframe": "1280s",
+       "node": {
+        "label": "Yunnan (Karajang)",
+        "lat": 25.0389,
+        "lon": 102.7183,
+        "region": "South-west China",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "account_only",
+       "story": "Marco describes missions to the south-west, where cowrie shells and salt cakes serve as money. Research on these currencies supports his presence in China."
+      },
+      {
+       "number": 20,
+       "title": "The Great Port of Zaiton",
+       "timeframe": "c. 1290",
+       "node": {
+        "label": "Quanzhou (Zaiton)",
+        "lat": 24.8741,
+        "lon": 118.6757,
+        "region": "Fujian coast",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Quanzhou, called Zaiton, is one of the busiest ports in the world, with Arab, Persian and Indian merchant communities."
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "title": "Return and Legacy",
+     "route_segment": "Quanzhou – Sumatra – Sri Lanka – India – Hormuz – Trebizond – Venice – Genoa",
+     "planned_levels": 5,
+     "levels": [
+      {
+       "number": 21,
+       "title": "Escorting Kököchin",
+       "timeframe": "c. 1291",
+       "node": {
+        "label": "Quanzhou harbour",
+        "lat": 24.8741,
+        "lon": 118.6757,
+        "region": "Fujian coast",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "The Polos leave with a fleet escorting the princess Kököchin to marry the Ilkhan of Persia. A Persian history mentions her arrival, which helps date the voyage."
+      },
+      {
+       "number": 22,
+       "title": "Waiting for the Monsoon",
+       "timeframe": "c. 1292",
+       "node": {
+        "label": "Samudra, Sumatra",
+        "lat": 5.15,
+        "lon": 97.25,
+        "region": "Northern Sumatra",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "account_only",
+       "story": "The fleet waits about five months in northern Sumatra for the monsoon winds to change before crossing the Bay of Bengal."
+      },
+      {
+       "number": 23,
+       "title": "Sri Lanka and the Coast of India",
+       "timeframe": "c. 1292 – 1293",
+       "node": {
+        "label": "Coromandel coast (Ma'bar)",
+        "lat": 10.8,
+        "lon": 79.8,
+        "region": "South India",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "account_only",
+       "story": "The book describes Sri Lanka's gems and the pearl fisheries and temples of the south Indian coast the Persians called Ma'bar."
+      },
+      {
+       "number": 24,
+       "title": "Home to Venice",
+       "timeframe": "1293 – 1295",
+       "node": {
+        "label": "Trebizond",
+        "lat": 41.0027,
+        "lon": 39.7168,
+        "region": "Empire of Trebizond",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "account_only",
+       "story": "After delivering the princess in Persia, the Polos travel overland to Trebizond on the Black Sea and sail home, reaching Venice in 1295."
+      },
+      {
+       "number": 25,
+       "title": "A Book Written in Prison",
+       "timeframe": "1298 – 1324",
+       "node": {
+        "label": "Genoa",
+        "lat": 44.4056,
+        "lon": 8.9463,
+        "region": "Republic of Genoa",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Held prisoner in Genoa during a war with Venice, Marco tells his story to the writer Rustichello da Pisa. The book spreads in many versions and later influences mapmakers and Columbus."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "christopher_columbus",
+   "title": "Columbus: Atlantic Crossings and Their Consequences",
+   "date_label": "1492 – 1504",
+   "is_starter": true,
+   "overview": "Four Atlantic voyages sponsored by the Crown of Castile, the Caribbean societies they reached, and the colonisation and harm that followed. The islands were home to Taíno, Lucayan and Kalinago peoples long before 1492.",
+   "route_summary": "Genoa and Lisbon; Palos and the Canary Islands; the Bahamas, Cuba and Hispaniola; the Lesser Antilles and Jamaica; Trinidad and the Orinoco; the Central American coast.",
+   "perspective_note": "Do not describe inhabited lands as previously unknown or simply 'discovered'. Present Indigenous societies as the central people of these places, and state plainly the violence, enslavement and population collapse that followed.",
+   "planned_level_count": 20,
+   "content_status": "level_slots_draft",
+   "badge_name": "Atlantic Crossings Historian",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Genoa, Lisbon and Iberian Sponsorship",
+     "route_segment": "Genoa – Lisbon – Granada – Palos – Canary Islands",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 1,
+       "title": "From Genoa to Lisbon",
+       "timeframe": "c. 1476 – 1485",
+       "node": {
+        "label": "Lisbon",
+        "lat": 38.7223,
+        "lon": -9.1393,
+        "region": "Kingdom of Portugal",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Born in Genoa, Columbus works in Portugal's Atlantic trade, where sailors know the winds around Madeira, the Azores and West Africa."
+      },
+      {
+       "number": 2,
+       "title": "The Capitulations of Santa Fe",
+       "timeframe": "1492",
+       "node": {
+        "label": "Santa Fe, near Granada",
+        "lat": 37.1886,
+        "lon": -3.7186,
+        "region": "Crown of Castile",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "After the fall of Granada in January 1492, Isabella I and Ferdinand II agree terms with Columbus, promising him titles and a share of profits."
+      },
+      {
+       "number": 3,
+       "title": "Three Ships at Palos",
+       "timeframe": "August 1492",
+       "node": {
+        "label": "Palos de la Frontera",
+        "lat": 37.2286,
+        "lon": -6.8936,
+        "region": "Andalusia",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "The Santa María, Pinta and Niña sail from Palos on 3 August 1492 with crews recruited with help from the local Pinzón family."
+      },
+      {
+       "number": 4,
+       "title": "The Canaries and the Trade Winds",
+       "timeframe": "September 1492",
+       "node": {
+        "label": "La Gomera, Canary Islands",
+        "lat": 28.0916,
+        "lon": -17.1133,
+        "region": "Canary Islands",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "The fleet resupplies in the Canary Islands, recently conquered by Castile from the Indigenous Guanche peoples, then catches the north-east trade winds west."
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "title": "The First Voyage, 1492–1493",
+     "route_segment": "Guanahani – Cuba – Hispaniola (Ayiti) – return via the Azores",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 5,
+       "title": "Landfall at Guanahani",
+       "timeframe": "12 October 1492",
+       "node": {
+        "label": "Guanahani (exact island debated)",
+        "lat": 24.05,
+        "lon": -74.5,
+        "region": "Lucayan Archipelago (Bahamas)",
+        "certainty": "disputed"
+       },
+       "narrative_basis": "disputed",
+       "story": "The fleet reaches an island its Lucayan inhabitants called Guanahani; Columbus renamed it San Salvador. Which modern island it was is still debated."
+      },
+      {
+       "number": 6,
+       "title": "Along the Coast of Cuba",
+       "timeframe": "October – November 1492",
+       "node": {
+        "label": "North-east Cuba",
+        "lat": 21.1,
+        "lon": -75.9,
+        "region": "Cuba",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "Columbus believes Cuba may be part of Asia. Taíno communities show the Europeans tobacco, hammocks and canoes."
+      },
+      {
+       "number": 7,
+       "title": "Ayiti and La Navidad",
+       "timeframe": "December 1492",
+       "node": {
+        "label": "La Navidad, Hispaniola",
+        "lat": 19.75,
+        "lon": -72.2,
+        "region": "Hispaniola (Ayiti)",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "The Santa María runs aground off Hispaniola. With help from the cacique Guacanagarí, timber from the wreck is used for a fort, La Navidad."
+      },
+      {
+       "number": 8,
+       "title": "Storms and Return",
+       "timeframe": "February – March 1493",
+       "node": {
+        "label": "Santa Maria, Azores",
+        "lat": 36.97,
+        "lon": -25.1,
+        "region": "Azores",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Returning on the westerlies, storms force the Niña into the Azores and then Lisbon before it reaches Palos in March 1493."
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "title": "The Second Voyage and Colonisation",
+     "route_segment": "Lesser Antilles – La Isabela – Jamaica (Xaymaca)",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 9,
+       "title": "The Lesser Antilles",
+       "timeframe": "November 1493",
+       "node": {
+        "label": "Guadeloupe (Karukera)",
+        "lat": 16.25,
+        "lon": -61.58,
+        "region": "Lesser Antilles",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "The second fleet of 17 ships reaches the Lesser Antilles, home to Kalinago communities, before sailing on to Hispaniola."
+      },
+      {
+       "number": 10,
+       "title": "La Isabela",
+       "timeframe": "1494",
+       "node": {
+        "label": "La Isabela",
+        "lat": 19.8889,
+        "lon": -71.0778,
+        "region": "Hispaniola",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "La Navidad is found destroyed. Columbus founds La Isabela, the first European town in the Americas, which suffers from disease and hunger."
+      },
+      {
+       "number": 11,
+       "title": "Tribute and Resistance",
+       "timeframe": "1494 – 1496",
+       "node": {
+        "label": "Cibao valley, Hispaniola",
+        "lat": 19.4,
+        "lon": -70.7,
+        "region": "Hispaniola",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "The colonists impose a gold tribute on Taíno communities and enslave people. Taíno leaders such as Caonabo resist."
+      },
+      {
+       "number": 12,
+       "title": "Xaymaca",
+       "timeframe": "1494",
+       "node": {
+        "label": "Jamaica (Xaymaca)",
+        "lat": 18.4,
+        "lon": -77.2,
+        "region": "Greater Antilles",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Columbus explores the south coast of Cuba and reaches Jamaica, called Xaymaca by its Taíno inhabitants."
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "title": "The Third and Fourth Voyages",
+     "route_segment": "Trinidad – Orinoco – Santo Domingo – Central America – Jamaica",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 13,
+       "title": "The Mouth of the Orinoco",
+       "timeframe": "1498",
+       "node": {
+        "label": "Gulf of Paria",
+        "lat": 10.3,
+        "lon": -62.0,
+        "region": "Trinidad and the Venezuelan coast",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "On the third voyage Columbus reaches Trinidad and the Gulf of Paria. The great freshwater outflow suggests a large landmass."
+      },
+      {
+       "number": 14,
+       "title": "Arrest at Santo Domingo",
+       "timeframe": "1500",
+       "node": {
+        "label": "Santo Domingo",
+        "lat": 18.4861,
+        "lon": -69.9312,
+        "region": "Hispaniola",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Complaints about harsh rule lead the Crown to send Francisco de Bobadilla, who sends Columbus back to Spain in chains."
+      },
+      {
+       "number": 15,
+       "title": "The Maya Trading Canoe",
+       "timeframe": "1502",
+       "node": {
+        "label": "Guanaja, Bay Islands",
+        "lat": 16.45,
+        "lon": -85.9,
+        "region": "Honduras coast",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "On the fourth voyage the fleet meets a large trading canoe carrying cloth, copper and cacao, evidence of extensive Maya trade networks."
+      },
+      {
+       "number": 16,
+       "title": "Stranded on Jamaica",
+       "timeframe": "1503 – 1504",
+       "node": {
+        "label": "St Ann's Bay, Jamaica",
+        "lat": 18.4364,
+        "lon": -77.2006,
+        "region": "Jamaica",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "With worm-eaten ships, the crew is stranded for a year. Columbus uses a predicted lunar eclipse in 1504 to pressure Taíno hosts to keep supplying food."
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "title": "Consequences and Memory",
+     "route_segment": "Tordesillas – Valladolid – the Caribbean today",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 17,
+       "title": "Dividing the World",
+       "timeframe": "1494",
+       "node": {
+        "label": "Tordesillas",
+        "lat": 41.5003,
+        "lon": -5.0003,
+        "region": "Castile",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Castile and Portugal agree the Treaty of Tordesillas, drawing a line through the Atlantic without consulting any of the peoples living beyond it."
+      },
+      {
+       "number": 18,
+       "title": "The Columbian Exchange",
+       "timeframe": "1492 onwards",
+       "node": {
+        "label": "Atlantic world",
+        "lat": 25.0,
+        "lon": -45.0,
+        "region": "Atlantic Ocean",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "Maize, potatoes and cacao travel east; horses, wheat, sugar cane and Old World diseases travel west."
+      },
+      {
+       "number": 19,
+       "title": "Catastrophe in the Caribbean",
+       "timeframe": "1492 – 1550",
+       "node": {
+        "label": "Hispaniola",
+        "lat": 18.9,
+        "lon": -71.0,
+        "region": "Greater Antilles",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "documented",
+       "story": "Violence, forced labour and epidemic disease cause a catastrophic decline of the Taíno population. Taíno heritage nevertheless survives in families, language and culture today."
+      },
+      {
+       "number": 20,
+       "title": "Remembering Columbus",
+       "timeframe": "1506 – today",
+       "node": {
+        "label": "Valladolid",
+        "lat": 41.6523,
+        "lon": -4.7245,
+        "region": "Castile",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Columbus dies in Valladolid in 1506. Today many places mark Indigenous Peoples' Day alongside or instead of Columbus Day."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ibn_battuta",
+   "title": "Ibn Battuta: Thirty Years Across Afro-Eurasia",
+   "date_label": "1325 – 1354",
+   "is_starter": true,
+   "overview": "A young legal scholar leaves Tangier on pilgrimage and keeps travelling for nearly thirty years, through North Africa, the Middle East, East Africa, Central and South Asia, and West Africa.",
+   "route_summary": "Tangier to Cairo; Damascus, Mecca and Baghdad; Aden and the Swahili coast; Anatolia, the Golden Horde and Central Asia; Delhi, the Maldives and China; home to Fez, then al-Andalus and Mali.",
+   "perspective_note": "The Rihla was written down by Ibn Juzayy, who borrowed some passages from earlier writers. Parts of the route, especially in China and the Volga region, are debated. Use 'according to the Rihla' where independent evidence is lacking.",
+   "planned_level_count": 24,
+   "content_status": "level_slots_draft",
+   "badge_name": "Rihla Companion",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Tangier to Cairo",
+     "route_segment": "Tangier – Tlemcen – Tunis – Alexandria – Cairo",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 1,
+       "title": "Leaving Tangier",
+       "timeframe": "1325",
+       "node": {
+        "label": "Tangier",
+        "lat": 35.7595,
+        "lon": -5.834,
+        "region": "Marinid Morocco",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "In June 1325 Ibn Battuta leaves his home town of Tangier to make the pilgrimage to Mecca."
+      },
+      {
+       "number": 2,
+       "title": "With the Caravan to Tunis",
+       "timeframe": "1325",
+       "node": {
+        "label": "Tunis",
+        "lat": 36.8065,
+        "lon": 10.1815,
+        "region": "Hafsid Ifriqiya",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "Travelling with caravans for safety, he reaches Tunis, where he is chosen as a qadi for the pilgrim caravan."
+      },
+      {
+       "number": 3,
+       "title": "Alexandria and the Lighthouse",
+       "timeframe": "1326",
+       "node": {
+        "label": "Alexandria",
+        "lat": 31.2001,
+        "lon": 29.9187,
+        "region": "Mamluk Egypt",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "In Alexandria he describes the ancient lighthouse, already partly ruined, and visits Sufi scholars."
+      },
+      {
+       "number": 4,
+       "title": "Mamluk Cairo",
+       "timeframe": "1326",
+       "node": {
+        "label": "Cairo",
+        "lat": 30.0444,
+        "lon": 31.2357,
+        "region": "Mamluk Sultanate",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Cairo, capital of the Mamluk Sultanate, is one of the largest cities in the world, full of mosques, colleges and markets."
+      }
+     ]
+    },
+    {
+     "number": 2,
+     "title": "Pilgrimage and the Middle East",
+     "route_segment": "Damascus – Medina – Mecca – Baghdad – Tabriz",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 5,
+       "title": "Damascus",
+       "timeframe": "1326",
+       "node": {
+        "label": "Damascus",
+        "lat": 33.5138,
+        "lon": 36.2765,
+        "region": "Mamluk Syria",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "He spends Ramadan in Damascus and studies with its scholars before joining the Syrian pilgrim caravan."
+      },
+      {
+       "number": 6,
+       "title": "The Hajj at Mecca",
+       "timeframe": "1326",
+       "node": {
+        "label": "Mecca",
+        "lat": 21.3891,
+        "lon": 39.8579,
+        "region": "Hijaz",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "After visiting Medina he completes his first hajj in Mecca in November 1326."
+      },
+      {
+       "number": 7,
+       "title": "Baghdad after the Mongols",
+       "timeframe": "1327",
+       "node": {
+        "label": "Baghdad",
+        "lat": 33.3152,
+        "lon": 44.3661,
+        "region": "Ilkhanate",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "Baghdad, sacked by the Mongols in 1258, is still recovering. He sees the Ilkhan Abu Sa'id there."
+      },
+      {
+       "number": 8,
+       "title": "The Bazaar of Tabriz",
+       "timeframe": "1327",
+       "node": {
+        "label": "Tabriz",
+        "lat": 38.08,
+        "lon": 46.2919,
+        "region": "Ilkhanate",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "He visits Tabriz and its great bazaar of jewels and silks before returning to Mecca."
+      }
+     ]
+    },
+    {
+     "number": 3,
+     "title": "The Red Sea and the Swahili Coast",
+     "route_segment": "Aden – Zeila – Mogadishu – Mombasa – Kilwa",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 9,
+       "title": "The Port of Aden",
+       "timeframe": "c. 1330",
+       "node": {
+        "label": "Aden",
+        "lat": 12.7855,
+        "lon": 45.0187,
+        "region": "Rasulid Yemen",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "Aden is a wealthy port where ships from India and Egypt meet. Its water comes from rain cisterns."
+      },
+      {
+       "number": 10,
+       "title": "Hospitality in Mogadishu",
+       "timeframe": "c. 1331",
+       "node": {
+        "label": "Mogadishu",
+        "lat": 2.0469,
+        "lon": 45.3182,
+        "region": "Somali coast",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "In Mogadishu he describes a sultan's court, rich cloth production and customs for hosting visiting merchants."
+      },
+      {
+       "number": 11,
+       "title": "Mombasa Island",
+       "timeframe": "c. 1331",
+       "node": {
+        "label": "Mombasa",
+        "lat": -4.0435,
+        "lon": 39.6682,
+        "region": "Swahili coast",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "He stays a night on Mombasa, an island town whose people grow bananas and lemons and import grain."
+      },
+      {
+       "number": 12,
+       "title": "Kilwa and the Gold Trade",
+       "timeframe": "c. 1331",
+       "node": {
+        "label": "Kilwa Kisiwani",
+        "lat": -8.9573,
+        "lon": 39.5104,
+        "region": "Swahili coast",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "He calls Kilwa one of the most beautiful towns in the world. Its wealth comes from gold traded from the interior via Sofala."
+      }
+     ]
+    },
+    {
+     "number": 4,
+     "title": "Anatolia, the Golden Horde and Central Asia",
+     "route_segment": "Konya – Golden Horde – Constantinople (debated) – Bukhara – Samarkand",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 13,
+       "title": "Towns of Anatolia",
+       "timeframe": "c. 1331 – 1332",
+       "node": {
+        "label": "Konya",
+        "lat": 37.8746,
+        "lon": 32.4932,
+        "region": "Anatolian beyliks",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "Anatolia is divided among Turkmen principalities. In Konya he visits the tomb of the poet Jalal al-Din Rumi."
+      },
+      {
+       "number": 14,
+       "title": "The Camp of Uzbek Khan",
+       "timeframe": "c. 1332",
+       "node": {
+        "label": "Golden Horde steppe",
+        "lat": 47.0,
+        "lon": 45.0,
+        "region": "Golden Horde",
+        "certainty": "approximate"
+       },
+       "narrative_basis": "disputed",
+       "story": "He joins the travelling camp of Uzbek Khan of the Golden Horde. His account of a trip north to Bulghar is doubted by many historians."
+      },
+      {
+       "number": 15,
+       "title": "A Journey to Constantinople",
+       "timeframe": "c. 1332",
+       "node": {
+        "label": "Constantinople",
+        "lat": 41.0086,
+        "lon": 28.9802,
+        "region": "Byzantine Empire",
+        "certainty": "documented"
+       },
+       "narrative_basis": "disputed",
+       "story": "According to the Rihla he escorts the khan's wife, a Byzantine princess, to Constantinople. Details of the visit are debated."
+      },
+      {
+       "number": 16,
+       "title": "Bukhara and Samarkand",
+       "timeframe": "c. 1333",
+       "node": {
+        "label": "Samarkand",
+        "lat": 39.6542,
+        "lon": 66.9597,
+        "region": "Chagatai Khanate",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "Crossing the steppe, he finds Bukhara still scarred by the Mongol conquest a century earlier, and admires Samarkand's gardens."
+      }
+     ]
+    },
+    {
+     "number": 5,
+     "title": "India, the Maldives and China",
+     "route_segment": "Delhi – Calicut – Maldives – Sri Lanka – Quanzhou",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 17,
+       "title": "Qadi of Delhi",
+       "timeframe": "1334 – 1341",
+       "node": {
+        "label": "Delhi",
+        "lat": 28.6139,
+        "lon": 77.209,
+        "region": "Delhi Sultanate",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Sultan Muhammad bin Tughluq appoints him a qadi (judge) in Delhi. He describes the sultan's generosity and his sudden harshness."
+      },
+      {
+       "number": 18,
+       "title": "Shipwreck at Calicut",
+       "timeframe": "1341 – 1342",
+       "node": {
+        "label": "Calicut (Kozhikode)",
+        "lat": 11.2588,
+        "lon": 75.7804,
+        "region": "Malabar coast",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "Sent as an envoy to China, he waits in Calicut, a busy pepper port, but a storm wrecks the fleet before he can embark."
+      },
+      {
+       "number": 19,
+       "title": "Judge in the Maldives",
+       "timeframe": "1343 – 1344",
+       "node": {
+        "label": "Malé, Maldives",
+        "lat": 4.1755,
+        "lon": 73.5093,
+        "region": "Maldives",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "In the Maldives he serves as a judge and marries. He notes that cowrie shells from the islands are used as money across the Indian Ocean."
+      },
+      {
+       "number": 20,
+       "title": "To China?",
+       "timeframe": "c. 1345 – 1346",
+       "node": {
+        "label": "Quanzhou (Zaitun)",
+        "lat": 24.8741,
+        "lon": 118.6757,
+        "region": "Yuan dynasty",
+        "certainty": "disputed"
+       },
+       "narrative_basis": "disputed",
+       "story": "The Rihla describes Quanzhou and travel inland in China. Many historians doubt how far he went, as parts of the description are vague or borrowed."
+      }
+     ]
+    },
+    {
+     "number": 6,
+     "title": "Return, Mali and the Rihla",
+     "route_segment": "Damascus – Fez – Granada – Sijilmasa – Mali – Timbuktu – Fez",
+     "planned_levels": 4,
+     "levels": [
+      {
+       "number": 21,
+       "title": "The Black Death",
+       "timeframe": "1348",
+       "node": {
+        "label": "Damascus",
+        "lat": 33.5138,
+        "lon": 36.2765,
+        "region": "Mamluk Syria",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Returning west, he witnesses the Black Death in Syria and Egypt in 1348 and learns that his mother has died of plague."
+      },
+      {
+       "number": 22,
+       "title": "Across to al-Andalus",
+       "timeframe": "c. 1350",
+       "node": {
+        "label": "Granada",
+        "lat": 37.1773,
+        "lon": -3.5986,
+        "region": "Nasrid Emirate of Granada",
+        "certainty": "documented"
+       },
+       "narrative_basis": "account_only",
+       "story": "Back in Morocco in 1349, he soon crosses to Granada, the last Muslim-ruled state in Iberia."
+      },
+      {
+       "number": 23,
+       "title": "The Court of Mali",
+       "timeframe": "1352 – 1353",
+       "node": {
+        "label": "Mali capital (site uncertain)",
+        "lat": 12.0,
+        "lon": -8.5,
+        "region": "Mali Empire",
+        "certainty": "disputed"
+       },
+       "narrative_basis": "documented",
+       "story": "Crossing the Sahara via the salt town of Taghaza, he reaches the court of Mansa Sulayman of Mali. The exact location of the capital is still debated."
+      },
+      {
+       "number": 24,
+       "title": "Writing the Rihla in Fez",
+       "timeframe": "1354 – 1355",
+       "node": {
+        "label": "Fez",
+        "lat": 34.0181,
+        "lon": -5.0078,
+        "region": "Marinid Morocco",
+        "certainty": "documented"
+       },
+       "narrative_basis": "documented",
+       "story": "Sultan Abu Inan Faris orders his travels written down. The scholar Ibn Juzayy composes the Rihla from Ibn Battuta's dictation."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "zheng_he",
+   "title": "Zheng He: The Treasure Fleets",
+   "date_label": "1405 – 1433",
+   "is_starter": false,
+   "overview": "Seven Ming dynasty voyages across the Indian Ocean, combining diplomacy, trade and naval power.",
+   "route_summary": "Nanjing and the Yangtze; Champa, Java and Malacca; Calicut and Sri Lanka; Hormuz; the Arabian Peninsula and the East African coast.",
+   "perspective_note": "Ship sizes recorded in later Ming texts are debated. Show the voyages as tribute diplomacy and trade, and include the perspectives of the states visited.",
+   "planned_level_count": 25,
+   "content_status": "outline_only",
+   "badge_name": "Treasure Fleet Navigator",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "The Yongle Court",
+     "route_segment": "Nanjing – Liujiagang",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 2,
+     "title": "Champa, Java and Malacca",
+     "route_segment": "Champa – Java – Palembang – Malacca",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 3,
+     "title": "Calicut and Ceylon",
+     "route_segment": "Calicut – Cochin – Galle",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 4,
+     "title": "Hormuz and Arabia",
+     "route_segment": "Hormuz – Aden – Jeddah",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 5,
+     "title": "East Africa and Legacy",
+     "route_segment": "Mogadishu – Malindi – Nanjing",
+     "planned_levels": 5,
+     "levels": []
+    }
+   ]
+  },
+  {
+   "slug": "ferdinand_magellan",
+   "title": "Magellan and Elcano: Around the World",
+   "date_label": "1519 – 1522",
+   "is_starter": false,
+   "overview": "The Spanish expedition that crossed the Pacific and returned as the first circumnavigation. Magellan was killed at Mactan in 1521; Juan Sebastián Elcano completed the voyage.",
+   "route_summary": "Seville and Sanlúcar; Rio de Janeiro and Patagonia; the strait; the Pacific crossing; Guam and the Philippines; the Moluccas; around Africa to Spain.",
+   "perspective_note": "Include the people of Guam (CHamoru), Cebu and Mactan, including Lapu-Lapu, as actors in the story. Antonio Pigafetta's journal is the main eyewitness source.",
+   "planned_level_count": 20,
+   "content_status": "outline_only",
+   "badge_name": "Circumnavigation Chronicler",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Seville and Departure",
+     "route_segment": "Seville – Sanlúcar – Canaries",
+     "planned_levels": 4,
+     "levels": []
+    },
+    {
+     "number": 2,
+     "title": "South America and the Strait",
+     "route_segment": "Rio de Janeiro – San Julián – Strait of Magellan",
+     "planned_levels": 4,
+     "levels": []
+    },
+    {
+     "number": 3,
+     "title": "The Pacific Crossing",
+     "route_segment": "Pacific Ocean – Guam",
+     "planned_levels": 4,
+     "levels": []
+    },
+    {
+     "number": 4,
+     "title": "The Philippines and Mactan",
+     "route_segment": "Homonhon – Cebu – Mactan",
+     "planned_levels": 4,
+     "levels": []
+    },
+    {
+     "number": 5,
+     "title": "Elcano's Return",
+     "route_segment": "Tidore – Indian Ocean – Cape of Good Hope – Sanlúcar",
+     "planned_levels": 4,
+     "levels": []
+    }
+   ]
+  },
+  {
+   "slug": "vasco_da_gama",
+   "title": "Vasco da Gama: The Sea Route to India",
+   "date_label": "1497 – 1524",
+   "is_starter": false,
+   "overview": "Portugal's first voyage around Africa to India and the violent establishment of Portuguese power in the Indian Ocean.",
+   "route_summary": "Lisbon; around the Cape of Good Hope; Mozambique, Mombasa and Malindi; across the Arabian Sea to Calicut; later voyages of 1502 and 1524.",
+   "perspective_note": "The Indian Ocean already had dense trade networks; the voyage relied on local pilots. Include the violence of the 1502 voyage.",
+   "planned_level_count": 20,
+   "content_status": "outline_only",
+   "badge_name": "Monsoon Route Navigator",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Lisbon to the Cape",
+     "route_segment": "Lisbon – Cape Verde – Cape of Good Hope",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 2,
+     "title": "The Swahili Coast",
+     "route_segment": "Mozambique – Mombasa – Malindi",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 3,
+     "title": "Calicut",
+     "route_segment": "Arabian Sea – Calicut",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 4,
+     "title": "Return and Later Voyages",
+     "route_segment": "Calicut – Lisbon – Cochin",
+     "planned_levels": 5,
+     "levels": []
+    }
+   ]
+  },
+  {
+   "slug": "james_cook",
+   "title": "James Cook: Pacific Voyages",
+   "date_label": "1768 – 1779",
+   "is_starter": false,
+   "overview": "Three British naval voyages across the Pacific, with science, mapping and encounters that had lasting colonial consequences.",
+   "route_summary": "Tahiti and the transit of Venus; Aotearoa New Zealand and the east coast of Australia; the Antarctic Circle; the North Pacific and Hawaiʻi.",
+   "perspective_note": "Pacific Islanders, Māori and Aboriginal and Torres Strait Islander peoples were navigators, hosts, guides and resisters. Tupaia's role as navigator should be central.",
+   "planned_level_count": 25,
+   "content_status": "outline_only",
+   "badge_name": "Pacific Voyages Historian",
+   "chapters": [
+    {
+     "number": 1,
+     "title": "Tahiti and the Transit of Venus",
+     "route_segment": "Plymouth – Tahiti",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 2,
+     "title": "Aotearoa and the East Coast of Australia",
+     "route_segment": "Aotearoa – Botany Bay (Kamay) – Endeavour River",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 3,
+     "title": "The Southern Ocean",
+     "route_segment": "Antarctic Circle – Tonga – Easter Island (Rapa Nui)",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 4,
+     "title": "The North Pacific",
+     "route_segment": "Nootka Sound – Bering Strait",
+     "planned_levels": 5,
+     "levels": []
+    },
+    {
+     "number": 5,
+     "title": "Hawaiʻi",
+     "route_segment": "Kauaʻi – Kealakekua Bay",
+     "planned_levels": 5,
+     "levels": []
+    }
+   ]
+  }
+ ]
+}

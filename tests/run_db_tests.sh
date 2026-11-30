@@ -53,6 +53,12 @@ assert b["inserted"] == 0 and b["unchanged"] == 520 and b["conflict_count"] == 0
 print("== re-import is a no-op (520 inserted, then 520 unchanged)")
 EOF
 
+# v1.4: link draft content to campaign levels and learning nodes; a rerun must add nothing.
+L1=$("${PSQL[@]}" -tAc 'select public.apply_v14_question_links()')
+L2=$("${PSQL[@]}" -tAc 'select public.apply_v14_question_links()')
+echo "== v1.4 question links: $L1 then $L2"
+[ "$L2" = '{"campaign_links_added": 0, "learning_links_added": 0}' ] || { echo "linking is not idempotent"; exit 1; }
+
 fail=0
 for f in "$ROOT"/tests/sql/[1-9]*.sql; do
   if "${PSQL[@]}" -f "$f" >/dev/null 2>"$WORK/err"; then
