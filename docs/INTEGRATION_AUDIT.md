@@ -107,3 +107,7 @@ maps `explorers_pioneers_discoverers` to the `travel_cultures` token entry.
 
 **Still open:** character depictions of four figures await a human cultural-accuracy review. Map shapes stay placeholders until licensed data (e.g. Natural Earth) is imported. There is no Supabase project yet.
 XP daily caps and LP awarding are stored as policy data; the scoring functions that apply them belong to Phase D.
+
+## v1.4 (2026-11-30)
+
+The v1.4 audit, preserve/change/add matrix, tests and blockers are in [`V14_INTEGRATION.md`](V14_INTEGRATION.md).

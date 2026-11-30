@@ -5,7 +5,9 @@ do $$ begin
   assert (select string_agg(display_name, ',' order by position) from rank_definitions)
     = 'Tourist,Traveler,Explorer,Navigator,Cartographer,Geographer,World Expert,Master Geographer,World Master',
     'rank order';
-  assert (select count(*) from historical_people) = 15, 'expected 15 distinct people';
+  -- v1.3: the Hall of Legends has 15 distinct people. v1.4 adds 3 campaign-only explorers (no roles).
+  assert (select count(distinct person_id) from character_roles) = 15, 'expected 15 distinct Hall of Legends people';
+  assert (select count(*) from historical_people) = 18, 'expected 15 Hall people + 3 campaign-only explorers';
   assert (select count(*) from character_roles) = 16, 'expected 16 roles';
   assert (select count(*) from character_roles where role_type = 'rank_legend') = 9, '9 rank legends';
   assert (select count(*) from character_roles where role_type = 'category_guide') = 7, '7 guides';
@@ -37,7 +39,8 @@ end $$;
 
 -- v1.3 policies, thresholds, leagues, trophy rules.
 do $$ begin
-  assert (select count(*) from game_policy_versions where is_active) = 5, 'five active policies';
+  -- 5 v1.3 policies + 4 v1.4 policies (learning, daily_challenge, campaign_unlocks, campaign_rewards).
+  assert (select count(*) from game_policy_versions where is_active) = 9, 'nine active policies';
   assert (select string_agg(t.rank_slug || ':' || t.min_verified_xp, ',' order by t.min_verified_xp)
           from xp_rank_thresholds t where t.policy_version_id = active_policy_id('xp_ranks'))
     = 'tourist:0,traveler:500,explorer:1500,navigator:3500,cartographer:7000,geographer:12000,'

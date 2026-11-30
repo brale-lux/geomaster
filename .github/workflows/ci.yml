@@ -32,8 +32,43 @@ jobs:
           python3 -I tool/generate_art_seed.py
           python3 -I tool/generate_flag_seed.py
           python3 -I tool/fetch_flags.py --offline
-          git diff --exit-code -- supabase/migrations assets/art/SHA256SUMS assets/flags/MANIFEST.json
+          python3 -I tool/generate_campaign_seed.py
+          git diff --exit-code -- supabase/migrations assets/art/SHA256SUMS assets/flags/MANIFEST.json \
+            app/assets/data reports/CAMPAIGN_CONTENT_GAP.csv reports/CAMPAIGN_CONTENT_GAP.md
       - name: Migrations, import and RLS tests (local Postgres 16)
         run: |
           export PG_BIN=$(ls -d /usr/lib/postgresql/*/bin | sort -V | tail -1)
           tests/run_db_tests.sh
+
+  flutter:
+    runs-on: ubuntu-24.04
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.1
+      - run: flutter pub get
+      - run: flutter analyze
+      - run: flutter test
+      - name: Android debug build (no signing)
+        run: flutter build apk --debug
+
+  ios-build:
+    # Signing is not configured: this proves the iOS target compiles. Store builds need an Apple
+    # developer account, certificates and provisioning profiles added as repository secrets.
+    runs-on: macos-15
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.1
+      - run: flutter pub get
+      - run: flutter build ios --debug --no-codesign
